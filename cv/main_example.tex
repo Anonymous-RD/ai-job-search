@@ -1,0 +1,164 @@
+%% Master CV - Rohit Haldar
+%% Comprehensive overview of all competencies, experience, and achievements.
+%% Use as a master reference when tailoring role-specific CVs.
+%%
+%% Compile with: lualatex main_example.tex
+
+\documentclass[11pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+\renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
+\colorlet{firstnamecolor}{color1}
+\colorlet{lastnamecolor}{color1}
+\colorlet{namecolor}{color1}
+\renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
+\renewcommand*{\labelitemi}{\strut\textcolor{color1}{\large\rmfamily\textbullet}}
+
+\usepackage[utf8]{inputenc}
+\ifpdftex\usepackage[T1]{fontenc}\fi
+\AtEndPreamble{\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,
+    urlcolor=blue,
+    pdftitle={Rohit Haldar - CV},
+    pdfpagemode=UseNone,
+}}
+\usepackage[scale=0.80]{geometry}
+\usepackage{import}
+\usepackage{needspace}
+
+% personal data
+\name{Rohit}{Haldar}
+\address{Bhubaneswar, Odisha, India (Remote / Open to relocation)}{}{}
+\phone[mobile]{+91 6370154429}
+\email{Rohithaldar636@gmail.com}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/rohit-haldar-7b277518b/}{\nolinkurl{https://www.linkedin.com/in/rohit-haldar-7b277518b/}}\\\href{https://github.com/Anonymous-RD}{\nolinkurl{https://github.com/Anonymous-RD}}\end{tabular}}
+
+\begin{document}
+
+\makecvtitle
+
+% ============================================================
+%     PROFILE STATEMENT
+% ============================================================
+
+\vspace{6pt}
+\small{Full-Stack \& MERN Product Engineer with 5+ years shipping performant web and mobile applications (MongoDB, Express.js, React.js, Node.js, TypeScript, Next.js) and 2+ years of applied AI/ML, GenAI, and Agentic AI experience building production Python/FastAPI AI services, RAG pipelines, and multi-agent workflows. Combines end-to-end engineering and DevOps ownership with UI/UX design, mentoring, and stakeholder communication to take products from concept to scalable deployment.}
+
+% ============================================================
+%     CORE COMPETENCIES
+% ============================================================
+
+\section{Core Competencies}
+\vspace{1pt}
+\begin{itemize}
+
+\item \textbf{MERN \& Frontend}: MongoDB, Express.js, React.js, Node.js, TypeScript, JavaScript, Next.js, React Native, Tailwind CSS, Material UI, Redux-style state management.
+
+\item \textbf{Backend \& Python APIs}: Python (FastAPI, Flask, Django, Pydantic), Node.js, REST APIs, Server-Sent Events (SSE), Java (Spring Boot, Hibernate), PostgreSQL, MySQL, Prisma, Mongoose.
+
+\item \textbf{AI/ML, GenAI \& Agentic AI}: LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, OpenAI Agents SDK, OpenAI/Anthropic/Gemini SDKs, RAG pipelines, FAISS, ChromaDB, Pinecone, Qdrant, PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers.
+
+\item \textbf{UI/UX, Design \& Creative}: Figma, Design Systems, Wireframing \& Prototyping, Adobe Photoshop, Illustrator, After Effects, Canva, Storyboarding, Video Editing.
+
+\item \textbf{Cloud, DevOps \& Languages}: AWS, Cloudflare, GitHub Actions CI/CD, Docker, system monitoring | Python, TypeScript, JavaScript, Java, C, C++, SQL.
+
+\end{itemize}
+
+% ============================================================
+%     PROFESSIONAL EXPERIENCE
+% ============================================================
+
+\section{Professional Experience}
+\vspace{3pt}
+\begin{itemize}
+
+\needspace{5\baselineskip}
+\item{\cventry{Dec 2025--Present}{Software Development Engineer}{IVTEX Corporate Solutions Pvt. Ltd.}{Bhubaneswar, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Own end-to-end feature delivery on a governance/monitoring platform --- requirement gathering, UI/UX design, backend architecture, and production deployment --- working directly with stakeholders.
+    \item Designed and built an AI-powered Project Monitoring \& Management System handling real-time progress tracking, milestone alerts, and risk scoring across multiple tenants, including a Python/FastAPI AI insight engine using LangChain, LangGraph, RAG, and LLM calls (OpenAI/Anthropic).
+    \item Built a real-time infrastructure health monitor tracking database latency, server memory, and CDN reachability, plus a live vulnerability scanner streaming \texttt{npm audit} output via Server-Sent Events.
+    \item Implemented GitHub Actions CI/CD pipelines and built responsive web and React Native mobile apps in React.js, TypeScript, and Tailwind CSS.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Jan 2024--Nov 2025}{Product Engineer}{Coding Blocks}{India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Optimized API integrations, cutting average response time by 30\% for a data-intensive product.
+    \item Increased app engagement by 12\% and cut crash rates by 7\% through performance optimization, memory-leak fixes, and UI/UX improvements.
+    \item Integrated RESTful APIs for real-time financial data rendering and improved dashboard performance using memoization and lazy loading.
+    \item Mentored junior developers and contributed to a shared UI component library, improving design consistency and team velocity.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Jul 2024--Jan 2025}{Full Stack Developer}{Web\_Bocket Pvt Ltd}{India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built and launched a departmental website end-to-end using React.js, Material UI, and React Router DOM with responsive layouts.
+    \item Led branding, graphic direction, and UI/UX visual design for client websites while collaborating in agile sprints.
+\end{itemize}}}
+
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Sep 2022--Jun 2024}{Software Engineer}{MSME Central Tool Room \& Training Centre (MSME CTTC)}{Bhubaneswar, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built scalable microservices and custom REST APIs powering core product features under high traffic.
+    \item Improved database query efficiency and resolved critical UI issues, contributing to a 15\% boost in user satisfaction scores.
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED PROJECTS
+% ============================================================
+
+\section{Selected Projects}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{AI-Powered Project Monitoring \& Management System} (MERN, Python/FastAPI, LangChain, LangGraph, Chart.js) -- Multi-tenant real-time platform with RAG insights and Scikit-learn/Pandas milestone risk prediction.
+\item \textbf{AI-GRAM Grievance Redressal Platform} (React.js, Material UI, Python, LangChain, FAISS/ChromaDB) -- Multi-channel intake (voice, chatbot, WhatsApp, SMS) with LLM categorization, sentiment/urgency detection, and multi-agent routing.
+\item \textbf{Paytm-style Digital Wallet \& Namo Jan Health / Odisha HMIS} -- Full-stack MERN P2P wallet with JWT auth; React Native mobile-first patient management app.
+\end{itemize}
+
+% ============================================================
+%     EDUCATION
+% ============================================================
+
+\section{Education}
+\vspace{1pt}
+\begin{itemize}
+
+\item{\cventry{2018--2022}{Bachelor of Technology (B.Tech), Computer Science}{BPUT University}{Odisha, India}{}{\vspace{1pt}
+Computer Science, Software Engineering, Algorithms, Databases, Web \& AI Systems.
+}}
+
+\end{itemize}
+
+% ============================================================
+%     LANGUAGES
+% ============================================================
+
+\section{Languages}
+\vspace{1pt}
+\begin{itemize}
+\item {Hindi (Native), Odia (Native), English (Fluent), Bengali (Fluent), Telugu (Fluent).}
+\end{itemize}
+
+% ============================================================
+%     REFERENCES
+% ============================================================
+
+\section{References}
+\vspace{1pt}
+\begin{itemize}
+\item{Available upon request.}
+\end{itemize}
+
+\end{document}
