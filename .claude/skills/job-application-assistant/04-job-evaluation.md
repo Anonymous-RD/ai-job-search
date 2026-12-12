@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Full-Stack MERN (React.js, Next.js, Node.js, Express.js, TypeScript, MongoDB), Python (FastAPI, Flask, Django), GenAI & Agentic AI (LangChain, LangGraph, RAG, OpenAI/Anthropic/Gemini SDKs, FAISS/ChromaDB), UI/UX Design (Figma, Tailwind CSS, Material UI)
+**Moderate match areas:** Deep Learning/ML (PyTorch, TensorFlow, Scikit-learn), React Native, Java (Spring Boot, Hibernate), Cloud/DevOps (AWS, Docker, GitHub Actions), IT Recruitment / Creator Outreach / Content & Video Editing
+**Weak match areas:** Pure hardware/embedded systems, low-level kernel/systems programming, hardcore Kubernetes/enterprise infra-only SRE
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Full-Stack / MERN Product Engineering, AI/ML & GenAI Integration, UI/UX & Frontend Architecture, End-to-End SaaS Delivery
+**Moderate:** IT Recruitment & Technical Talent Outreach, Influencer Marketing & Brand Solutions, Content Strategy / Video & Graphic Design, Mentoring
+**Entry-level:** Enterprise-only SAP/ERP administration, pure non-technical sales
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -97,9 +97,10 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Remote (India or global): PASS
+- Hybrid / On-site in Bhubaneswar or anywhere in India (open to relocation): PASS
+- International relocation with visa sponsorship: PASS (if employer sponsors)
+- International on-site with explicit "no visa sponsorship": FAIL (Eligibility Gate)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -113,19 +114,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Build high-impact Full-Stack / MERN and AI/GenAI products end-to-end (SDE, Product Engineer, AI/ML Engineer)
+- Leverage cross-functional strengths across UI/UX, automation, mentoring, and digital/brand solutions
+- Work in remote-friendly or high-growth environments (India or sponsored international roles)
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: End-to-end product building, AI/LLM & agentic workflows, UI/UX & design systems, automation, mentoring, creative/brand strategy
+- Tasks that drain: Purely repetitive maintenance with zero ownership or creative/technical problem-solving
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Employed at IVTEX Corporate Solutions Pvt. Ltd.; selective for growth, impact, and compensation
+- **Flexibility**: Open to remote (India or global) and relocation (India or visa-sponsored international)
+- **Professional development**: Deepening GenAI/agentic systems, scalable full-stack architecture, and product/design leadership
 
 ### 6. Salary Benchmark (Optional)
 

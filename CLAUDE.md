@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Rohit Haldar
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. The AI assistant acts as a career advisor and application assistant for Rohit Haldar, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,87 +10,76 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Rohit Haldar
+- **Location:** Bhubaneswar, Odisha, India (Remote / Open to relocation)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Fluent |
+  | Hindi | Native |
+  | Odia | Native |
+  | Bengali | Fluent |
+  | Telugu | Fluent |
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed (Software Development Engineer at IVTEX Corporate Solutions Pvt. Ltd.)
+- **LinkedIn headline:** "SDE | MERN | UI/UX Designer | Mentor | AI & ML Enthusiast | Editor | Automations | Influencer Marketing | Brand Solutions"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed; Outside India: requires visa sponsorship (open to remote roles or sponsored relocation)
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech in Computer Science** (2018-2022) - BPUT University, Odisha
+  - Topics: Computer Science, Software Engineering, Algorithms, Databases, Web & AI Systems
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Software Development Engineer** (Dec 2025 - Present) - **IVTEX Corporate Solutions Pvt. Ltd.** (Bhubaneswar, Odisha, India)
+  - End-to-end feature delivery on a governance/monitoring platform (UI/UX, backend architecture, CI/CD, deployment)
+  - Built an AI-powered Project Monitoring & Management System (Python/FastAPI, LangChain, LangGraph, RAG, OpenAI/Anthropic)
+  - Built a real-time infrastructure health monitor and SSE live `npm audit` vulnerability scanner
+- **Product Engineer** (Jan 2024 - Nov 2025) - **Coding Blocks** (India)
+  - Cut average API response time by 30%, increased app engagement by 12%, and reduced crash rates by 7%
+  - Mentored junior developers and contributed to a shared UI component library
+- **Full Stack Developer** (Jul 2024 - Jan 2025) - **Web_Bocket Pvt Ltd** (India)
+  - Built and launched departmental and client websites end-to-end (React.js, Material UI, branding, UI/UX)
+- **Software Engineer** (Sep 2022 - Jun 2024) - **MSME Central Tool Room & Training Centre (MSME CTTC)** (Bhubaneswar, Odisha, India)
+  - Built scalable microservices/REST APIs and improved DB/UI performance (+15% user satisfaction)
+- **Brand, Creator & Social Media Experience** - **ForGood Code, Sparker Photography, Independent Collaborations**
+  - Tech educational visuals, creative direction, video editing, creator discovery, outreach, and brand strategy
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** MERN (MongoDB, Express.js, React.js, Node.js), TypeScript, Next.js, Python (FastAPI, Flask, Django), LangChain, LangGraph, RAG, OpenAI/Anthropic/Gemini SDKs, UI/UX (Figma, Tailwind CSS, Material UI)
+- **Secondary:** PyTorch, TensorFlow, Scikit-learn, Hugging Face, LlamaIndex, CrewAI, AutoGen, React Native, Java (Spring Boot, Hibernate), IT Recruitment / Talent Outreach, Influencer Marketing & Content Strategy
+- **Domain:** Full-Stack Product Engineering, Applied AI/ML & GenAI Systems, UI/UX & Brand Direction, Creator/Technical Outreach
+- **Software:** PostgreSQL, MySQL, FAISS, ChromaDB, Pinecone, Qdrant, AWS, Cloudflare, GitHub Actions, Docker, Photoshop, Illustrator, After Effects, Canva
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- None listed.
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None listed.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- None listed.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **End-to-End Builder & Communicator** - Takes products from stakeholder discovery and UI/UX through backend/AI architecture and production monitoring
+- **Strengths:** Full-stack & GenAI delivery, measurable performance optimization, mentoring, cross-functional communication, visual/brand fluency
+- **Growth areas:** Tailoring focus per role track (Engineering/AI vs. UI/UX vs. Outreach/Marketing)
+- **Thrives in:** High-ownership product/AI teams, remote or flexible environments, cross-functional collaboration
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Shipping end-to-end full-stack and GenAI/agentic AI products
+- Automations, UI/UX craft, mentoring, and creative/brand problem-solving
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- **Software & AI:** SaaS, AI/GenAI Startups, EdTech, FinTech, Developer Tools, Product Companies
+- **Design, Media & Talent:** UI/UX Product Teams, Influencer Marketing & Brand Solutions, Technical/IT Recruitment
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Purely repetitive maintenance with zero ownership or growth
+- On-site international roles that explicitly refuse visa sponsorship
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

@@ -39,6 +39,48 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
+## STAR Candidates (Complete Manually)
+
+### AI-Powered Project Monitoring & Management System
+**Source:** CV - Software Development Engineer, IVTEX Corporate Solutions Pvt. Ltd.
+**What happened:** Designed and built a multi-tenant AI project monitoring platform with Python/FastAPI, LangChain, LangGraph, RAG, real-time infra health monitoring, and an SSE live vulnerability scanner.
+**Why it matters:** System design, GenAI/agentic workflows, end-to-end ownership, stakeholder collaboration
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### API Latency & App Engagement Optimization
+**Source:** CV - Product Engineer, Coding Blocks
+**What happened:** Optimized API integrations (30% faster response time), fixed memory leaks, and improved UI/UX, raising engagement by 12% and cutting crash rates by 7%.
+**Why it matters:** Performance engineering, debugging, measurable product impact, mentoring
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Database & UI Optimization
+**Source:** CV - Software Engineer, MSME CTTC
+**What happened:** Built scalable microservices and improved database query efficiency and critical UI flows, boosting user satisfaction by 15%.
+**Why it matters:** Backend scalability, database tuning, cross-functional delivery
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### AI-GRAM Grievance Redressal Platform
+**Source:** CV - Relevant Projects
+**What happened:** Built a multi-channel intake system (voice, chatbot, WhatsApp, SMS) with Hugging Face/LLM categorization, sentiment/urgency detection, and multi-agent routing.
+**Why it matters:** Applied NLP/LLM engineering, vector search (FAISS/ChromaDB), multi-channel UX
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"

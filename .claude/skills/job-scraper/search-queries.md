@@ -1,123 +1,129 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
-
 ## Installed portal CLIs (primary for `/scrape`)
 
 `/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. None ship with AI Job Search: copy the ones for your market from [community-portals](https://github.com/ai-job-search-dev/community-portals) (e.g. `linkedin-search`, `freehire-search` under `portals/global/`), or build one with `/add-portal`. You do **not** need a matching `site:` line below for those CLIs to run.
 
 The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
 
-**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
+**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table where you target roles (primarily English for tech/global/India roles).
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (trusted job boards & installed CLIs):
+- **linkedin-search** (CLI) — LinkedIn public job listings (India / Remote / Global)
+- **freehire-search** (CLI) — Tech-focused global & remote listings via freehire.me
+- **wellfound.com** — Startup & product engineering / AI roles (remote & India)
+- **workatastartup.com** (Y Combinator) — Vetted YC-backed startup engineering, AI & design roles
+- **crunchbase.com** / **builtin.com** — Funded tech companies & verified company profiles
+- **naukri.com** / **instahyre.com** / **hirist.tech** — Verified India tech & product roles
+- **remoteok.com** / **weworkremotely.com** — Vetted global remote tech & design roles
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+Secondary (direct company ATS career pages via Google — avoids spam/fake aggregators):
+- `site:boards.greenhouse.io`, `site:jobs.lever.co`, `site:jobs.ashbyhq.com`, `site:jobs.workable.com`
+
+*(Avoid untrusted/scrape-heavy spam aggregators; prefer the installed CLIs, official company career pages, and the trusted platforms above.)*
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority.
 
-Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
+### Priority 1: Full-Stack / MERN & Product Engineering
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
-
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+These match your core software and product engineering track.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Full Stack Developer
+MERN Stack Developer
+Product Engineer
+Software Development Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:naukri.com "Full Stack Developer" MERN React Node India OR Remote
+site:linkedin.com/jobs "Full Stack" OR "Product Engineer" TypeScript React India OR Remote
+site:wellfound.com "Full Stack Engineer" OR "Product Engineer" remote
+site:boards.greenhouse.io OR site:jobs.lever.co "Full Stack" TypeScript Python remote
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: AI / ML & GenAI Engineering
 
-These match your domain expertise.
+These match your applied AI, RAG, and agentic workflow experience.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+AI Engineer
+GenAI Engineer
+Machine Learning Engineer
+LLM Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:naukri.com "AI Engineer" OR "GenAI" FastAPI LangChain India OR Remote
+site:linkedin.com/jobs "GenAI Engineer" OR "AI Engineer" LangGraph RAG India OR Remote
+site:wellfound.com "AI Engineer" LLM Python remote
+site:jobs.ashbyhq.com OR site:boards.greenhouse.io "AI Engineer" LangChain Python remote
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: UI/UX Design, Automations & Creative Tech
 
-Adjacent roles you could pivot into.
+Adjacent design, frontend, and automation roles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+UI UX Designer
+Frontend Engineer
+Design Engineer
+AI Automation Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:naukri.com "UI UX Designer" Figma React India OR Remote
+site:linkedin.com/jobs "Design Engineer" OR "Frontend Engineer" Figma React India OR Remote
+site:wellfound.com "UI UX Designer" OR "Design Engineer" remote
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: IT Recruitment, Influencer Marketing & Brand Solutions
 
-Wider net for general technical roles.
+Your talent outreach, creator collaborations, and digital/brand strategy track.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+IT Recruiter
+Technical Recruiter
+Influencer Marketing
+Brand Solutions
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:naukri.com "Technical Recruiter" OR "IT Recruiter" India OR Remote
+site:linkedin.com/jobs "Influencer Marketing" OR "Brand Solutions" India OR Remote
+site:linkedin.com/jobs "IT Recruiter" remote India
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+- **Ideal:** Remote (India or global), Bhubaneswar (Odisha)
+- **Acceptable:** Any major tech hub in India (Bengaluru, Hyderabad, Pune, Delhi NCR, Mumbai, Chennai — open to relocation)
+- **Acceptable (International):** Remote global, or international relocation **with visa sponsorship**
+- **Reject / Deal-breaker:** International on-site roles explicitly stating no visa sponsorship
 
 ## Language Filter
 
-Your working languages and levels are in CLAUDE.md's Languages table. When filtering scraped results, apply `04-job-evaluation.md`'s Language Gate: a posting requiring a language you haven't declared at all is excluded; a posting requiring a higher level than you declared in a language you do work in is not excluded, flag it clearly instead (see `job-scraper/SKILL.md`'s Step 3 "Quick Fit Assessment" for how the flag surfaces in `/scrape` output). Postings simply *written* in a language you don't work in, that don't require it on the job, are fine.
+Working languages in CLAUDE.md: English (Fluent), Hindi (Native), Odia (Native), Bengali (Fluent), Telugu (Fluent). Apply `04-job-evaluation.md`'s Language Gate: exclude postings requiring an undeclared language; flag postings requiring a higher level than declared.
 
 ## Date Filter
 
@@ -126,4 +132,5 @@ Only include jobs posted within the last 14 days, matching `/scrape` Step 1b.3: 
 ## Adapting Queries
 
 If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- "/scrape genai" -> Priority 2 queries + custom GenAI/RAG queries
+- "/scrape recruiter" -> Priority 4 queries + custom technical recruiter queries

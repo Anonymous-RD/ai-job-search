@@ -1,69 +1,40 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV - Rohit Haldar
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
-%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force the name and section headings to render in moderncv blue (color1).
-% Default banking leaves them black: moderncvstylebanking.sty's \colorlet
-% copies (not aliases) the pre-scheme accent colour, so the name colours are
-% frozen before \moderncvcolor runs. Re-let them after. \namefont is the hook
-% every name-style macro routes through, so this also works on moderncv 2.3.1
-% (Debian/Ubuntu apt), which has no \firstnamestyle/\lastnamestyle at all.
 \renewcommand*{\namefont}{\fontsize{34}{36}\bfseries\upshape}
 \colorlet{firstnamecolor}{color1}
 \colorlet{lastnamecolor}{color1}
 \colorlet{namecolor}{color1}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
-% Banking's awesome icon set renews \labelitemi as a FontAwesome circle whose
-% ToUnicode maps to U+1F7E4, so each bullet extracts as an emoji in the PDF
-% text layer that ATS parsers read. Use moderncv.cls's own text bullet instead.
 \renewcommand*{\labelitemi}{\strut\textcolor{color1}{\large\rmfamily\textbullet}}
 
 \usepackage[utf8]{inputenc}
-% pdflatex fallback only (the documented engine is lualatex, which skips this
-% branch). Without T1 font encoding pdflatex builds accented letters with
-% \accent, and the PDF text layer stores them decomposed - `e` + U+0300 rather
-% than U+00E8 - so an ATS keyword match on "Genève" fails while the page looks
-% right. moderncv 2.5 loads T1 itself under pdflatex; 2.3.1 (Debian/Ubuntu apt)
-% does not. \ifpdftex comes from iftex, which every moderncv version loads.
 \ifpdftex\usepackage[T1]{fontenc}\fi
-% moderncv loads hyperref itself in an \AtEndPreamble hook, so \hypersetup
-% must go in an \AtEndPreamble of our own: on moderncv < 2.4 a top-level
-% \usepackage{hyperref} clashes with the class's own
-% \RequirePackage[unicode]{hyperref}. From 2.4.0 the class passes its options
-% through \PassOptionsToPackage instead, which is what removes that clash.
 \AtEndPreamble{\hypersetup{
     colorlinks=true,
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
-    % Keep pdfpagemode=UseNone: this block runs after moderncv's own
-    % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
-    % value here would win and open every CV in fullscreen presentation mode.
+    pdftitle={Rohit Haldar - CV},
     pdfpagemode=UseNone,
 }}
 \usepackage[scale=0.80]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-% Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
-% One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+\name{Rohit}{Haldar}
+\address{Bhubaneswar, Odisha, India (Remote / Open to relocation)}{}{}
+\phone[mobile]{+91 6370154429}
+\email{Rohithaldar636@gmail.com}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://www.linkedin.com/in/rohit-haldar-7b277518b/}{\nolinkurl{https://www.linkedin.com/in/rohit-haldar-7b277518b/}}\\\href{https://github.com/Anonymous-RD}{\nolinkurl{https://github.com/Anonymous-RD}}\end{tabular}}
 
 \begin{document}
 
@@ -74,7 +45,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{Full-Stack \& MERN Product Engineer with 5+ years shipping performant web and mobile applications (MongoDB, Express.js, React.js, Node.js, TypeScript, Next.js) and 2+ years of applied AI/ML, GenAI, and Agentic AI experience building production Python/FastAPI AI services, RAG pipelines, and multi-agent workflows. Combines end-to-end engineering and DevOps ownership with UI/UX design, mentoring, and stakeholder communication to take products from concept to scalable deployment.}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -84,15 +55,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{MERN \& Frontend}: MongoDB, Express.js, React.js, Node.js, TypeScript, JavaScript, Next.js, React Native, Tailwind CSS, Material UI, Redux-style state management.
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{Backend \& Python APIs}: Python (FastAPI, Flask, Django, Pydantic), Node.js, REST APIs, Server-Sent Events (SSE), Java (Spring Boot, Hibernate), PostgreSQL, MySQL, Prisma, Mongoose.
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{AI/ML, GenAI \& Agentic AI}: LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, OpenAI Agents SDK, OpenAI/Anthropic/Gemini SDKs, RAG pipelines, FAISS, ChromaDB, Pinecone, Qdrant, PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers.
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{UI/UX, Design \& Creative}: Figma, Design Systems, Wireframing \& Prototyping, Adobe Photoshop, Illustrator, After Effects, Canva, Storyboarding, Video Editing.
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{Cloud, DevOps \& Languages}: AWS, Cloudflare, GitHub Actions CI/CD, Docker, system monitoring | Python, TypeScript, JavaScript, Java, C, C++, SQL.
 
 \end{itemize}
 
@@ -104,34 +75,56 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Dec 2025--Present}{Software Development Engineer}{IVTEX Corporate Solutions Pvt. Ltd.}{Bhubaneswar, India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item Own end-to-end feature delivery on a governance/monitoring platform --- requirement gathering, UI/UX design, backend architecture, and production deployment --- working directly with stakeholders.
+    \item Designed and built an AI-powered Project Monitoring \& Management System handling real-time progress tracking, milestone alerts, and risk scoring across multiple tenants, including a Python/FastAPI AI insight engine using LangChain, LangGraph, RAG, and LLM calls (OpenAI/Anthropic).
+    \item Built a real-time infrastructure health monitor tracking database latency, server memory, and CDN reachability, plus a live vulnerability scanner streaming \texttt{npm audit} output via Server-Sent Events.
+    \item Implemented GitHub Actions CI/CD pipelines and built responsive web and React Native mobile apps in React.js, TypeScript, and Tailwind CSS.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Jan 2024--Nov 2025}{Product Engineer}{Coding Blocks}{India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item Optimized API integrations, cutting average response time by 30\% for a data-intensive product.
+    \item Increased app engagement by 12\% and cut crash rates by 7\% through performance optimization, memory-leak fixes, and UI/UX improvements.
+    \item Integrated RESTful APIs for real-time financial data rendering and improved dashboard performance using memoization and lazy loading.
+    \item Mentored junior developers and contributed to a shared UI component library, improving design consistency and team velocity.
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{Jul 2024--Jan 2025}{Full Stack Developer}{Web\_Bocket Pvt Ltd}{India}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item Built and launched a departmental website end-to-end using React.js, Material UI, and React Router DOM with responsive layouts.
+    \item Led branding, graphic direction, and UI/UX visual design for client websites while collaborating in agile sprints.
 \end{itemize}}}
 
+\vspace{3pt}
+
+\needspace{5\baselineskip}
+\item{\cventry{Sep 2022--Jun 2024}{Software Engineer}{MSME Central Tool Room \& Training Centre (MSME CTTC)}{Bhubaneswar, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Built scalable microservices and custom REST APIs powering core product features under high traffic.
+    \item Improved database query efficiency and resolved critical UI issues, contributing to a 15\% boost in user satisfaction scores.
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED PROJECTS
+% ============================================================
+
+\section{Selected Projects}
+\vspace{1pt}
+\begin{itemize}
+\item \textbf{AI-Powered Project Monitoring \& Management System} (MERN, Python/FastAPI, LangChain, LangGraph, Chart.js) -- Multi-tenant real-time platform with RAG insights and Scikit-learn/Pandas milestone risk prediction.
+\item \textbf{AI-GRAM Grievance Redressal Platform} (React.js, Material UI, Python, LangChain, FAISS/ChromaDB) -- Multi-channel intake (voice, chatbot, WhatsApp, SMS) with LLM categorization, sentiment/urgency detection, and multi-agent routing.
+\item \textbf{Paytm-style Digital Wallet \& Namo Jan Health / Odisha HMIS} -- Full-stack MERN P2P wallet with JWT auth; React Native mobile-first patient management app.
 \end{itemize}
 
 % ============================================================
@@ -142,14 +135,8 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
-\vspace{3pt}
-
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2018--2022}{Bachelor of Technology (B.Tech), Computer Science}{BPUT University}{Odisha, India}{}{\vspace{1pt}
+Computer Science, Software Engineering, Algorithms, Databases, Web \& AI Systems.
 }}
 
 \end{itemize}
@@ -161,27 +148,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item {Hindi (Native), Odia (Native), English (Fluent), Bengali (Fluent), Telugu (Fluent).}
 \end{itemize}
 
 % ============================================================
